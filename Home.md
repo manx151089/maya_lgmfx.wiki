@@ -1,5 +1,5 @@
 # Maya tools
-So for now I have this in two main sections divided into asset-pack and BamCrowdTools
+I have this in two main sections divided into asset-pack and BamCrowdTools
 
 ## Asset Pack
 
