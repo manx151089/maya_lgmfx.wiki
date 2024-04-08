@@ -1,18 +1,17 @@
 # Maya tools
+So for now I have this in two main sections divided into asset-pack and BamCrowdTools
+
 ## Asset Pack
 
-This is my prototype for automating the packaging, loading, and assembling of geometries, caches, and published data for Maya and the development is still in progress.
+This is my prototype for automating the packaging, loading, and assembling of geometries, caches, and published data for Maya and the development is still in progress. The basic idea is to have in every scene some dynamic metadata that loads from a JSON file and is finally controlled by a UI which I will probably setup in QT.
 
-## customPointNode plugin
+### customPointNode plugin
 
 This plugin will let the user create a building block unit of the assetPack. For now, this is a Maya proxy object.
 
-## apCore script
+### apCore script
 
-This script will lay out the customPointNodes and set them up as assetPack nodes.
-
-
-This contains and will contain the core 
+This script will lay out the customPointNodes and set them up as assetPack nodes. This will contain the core functions to lay out and do major processing on all customPointNodes nodes.
 
 ## BamCrowdTools scripts
 
