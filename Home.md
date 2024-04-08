@@ -1,9 +1,9 @@
 # Maya tools
-I have this in two main sections divided into asset-pack and BamCrowdTools
+There are two main sections in this repository which are Asset Pack and BamCrowdTools.
 
 ## Asset Pack
 
-This is my prototype for automating the packaging, loading, and assembling of geometries, caches, and published data for Maya and the development is still in progress. The basic idea is to have in every scene some dynamic metadata that loads from a JSON file and is finally controlled by a UI which I will probably setup in QT.
+This is my prototype for automating the packaging, loading, and assembling of geometries, caches, and published data for Maya and the development is still in progress. The basic idea is to have in every scene some dynamic metadata that loads from a JSON file and is finally controlled by a UI which I will probably set up in QT.
 
 ### customPointNode plugin
 
